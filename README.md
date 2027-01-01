@@ -2,7 +2,9 @@
 
 Which files changed since the last trusted snapshot?
 
-![Four files across two snapshots. Three changes trigger events and one file stays unchanged.](preview.svg)
+![Cumulative changes from the actual temporary folder demo. The final scan reports one modification, one deletion and one addition.](preview.jpg)
+
+Cumulative changes from the actual temporary folder demo. The final scan reports one modification, one deletion and one addition. [Reproduce the plot](plot.py) with Matplotlib and NumPy using `python plot.py`.
 
 The demo edits one file, adds one and removes one in a temporary folder. An unchanged fourth file generates no event.
 

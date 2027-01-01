@@ -1,0 +1,36 @@
+# File integrity monitor
+
+Which files changed since the last trusted snapshot?
+
+The demo edits one file, adds one and removes one in a temporary folder. An unchanged fourth file generates no event.
+
+### Example output
+
+~~~text
+deleted    old.txt
+modified   policy.ini
+added      report.csv
+~~~
+
+### How it works
+
+Stream each regular file through SHA-256. Compare relative paths and digests against a JSON baseline stored outside the monitored directory. Each run prints events and exits with status 1 on changes.
+
+### Run locally
+
+Use Python 3.12 in a fresh virtual environment.
+
+~~~sh
+python main.py
+python -m unittest -v
+~~~
+
+Create a baseline with `python main.py ./sample --baseline ../baseline.json --init`. Repeat without `--init` to check. Redirect stdout to an external JSONL log.
+
+### Verification and limits
+
+The [test suite](test_main.py) passed 3 checks locally. The [example](example.txt) comes from [main.py](main.py) with its default inputs.
+
+Local snapshots cannot detect tampering with the baseline itself. Protect that file separately. Symlinks are skipped. Use a quiet directory to avoid partial writes.
+
+_New study project · AI-assisted implementation._

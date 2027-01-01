@@ -1,0 +1,3 @@
+deleted    old.txt
+modified   policy.ini
+added      report.csv

@@ -8,6 +8,10 @@ Cumulative changes from the actual temporary folder demo. The final scan reports
 
 The demo edits one file, adds one and removes one in a temporary folder. An unchanged fourth file generates no event.
 
+### Experiment
+
+**Content matching.** Pair deleted and added paths only when their digest occurs once on each side of the change. Ambiguous copies remain separate events. The demo works in a temporary directory. A matching digest suggests a move but cannot prove intent. Run `python study.py` to reproduce [the recorded output](study.csv).
+
 ### Example output
 
 ~~~text
@@ -33,7 +37,7 @@ Create a baseline with `python main.py ./sample --baseline ../baseline.json --in
 
 ### Verification and limits
 
-The [test suite](test_main.py) passed 3 checks locally. The [example](example.txt) comes from [main.py](main.py) with its default inputs.
+The [test suite](test_main.py) passed 5 checks locally. The [example](example.txt) comes from [main.py](main.py) with its default inputs.
 
 Local snapshots cannot detect tampering with the baseline itself. Protect that file separately. Symlinks are skipped. Use a quiet directory to avoid partial writes.
 

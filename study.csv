@@ -1,0 +1,3 @@
+event,path,destination
+possible_move,report.txt,archive.txt
+modified,settings.ini,

@@ -2,6 +2,8 @@
 
 Which files changed since the last trusted snapshot?
 
+![Four files across two snapshots. Three changes trigger events and one file stays unchanged.](preview.svg)
+
 The demo edits one file, adds one and removes one in a temporary folder. An unchanged fourth file generates no event.
 
 ### Example output

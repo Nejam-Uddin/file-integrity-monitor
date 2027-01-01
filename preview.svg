@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="290" viewBox="0 0 940 290" font-family="Segoe UI, Arial, sans-serif">
+<title>Baseline comparison</title>
+<rect x="0" y="0" width="940" height="290" fill="#102435" rx="15"/>
+<text x="30" y="43" fill="#f0f6fc" text-anchor="start" font-size="24" font-weight="650">Baseline comparison</text>
+<text x="910" y="40" fill="#54dcc2" text-anchor="end" font-size="14" font-weight="650">TEMPORARY FOLDER   /   SHA-256</text>
+<text x="35" y="86" fill="#a7bdd1" text-anchor="start" font-size="16" font-weight="400">File</text>
+<text x="324" y="86" fill="#a7bdd1" text-anchor="start" font-size="16" font-weight="400">Before</text>
+<text x="535" y="86" fill="#a7bdd1" text-anchor="start" font-size="16" font-weight="400">After</text>
+<text x="784" y="86" fill="#a7bdd1" text-anchor="start" font-size="16" font-weight="400">Event</text>
+<rect x="29" y="99" width="876" height="37" fill="#20394e" rx="6"/>
+<text x="36" y="126" fill="#f0f6fc" text-anchor="start" font-size="17" font-weight="400">policy.ini</text>
+<text x="324" y="126" fill="#f0f6fc" text-anchor="start" font-size="17" font-weight="400">v1</text>
+<text x="535" y="126" fill="#f0f6fc" text-anchor="start" font-size="17" font-weight="400">v2</text>
+<text x="784" y="126" fill="#ffb875" text-anchor="start" font-size="17" font-weight="600">Modified</text>
+<rect x="29" y="141" width="876" height="37" fill="#102435" rx="6"/>
+<text x="36" y="168" fill="#f0f6fc" text-anchor="start" font-size="17" font-weight="400">report.csv</text>
+<text x="324" y="168" fill="#f0f6fc" text-anchor="start" font-size="17" font-weight="400">—</text>
+<text x="535" y="168" fill="#f0f6fc" text-anchor="start" font-size="17" font-weight="400">empty file</text>
+<text x="784" y="168" fill="#54dcc2" text-anchor="start" font-size="17" font-weight="600">Added</text>
+<rect x="29" y="183" width="876" height="37" fill="#20394e" rx="6"/>
+<text x="36" y="210" fill="#f0f6fc" text-anchor="start" font-size="17" font-weight="400">old.txt</text>
+<text x="324" y="210" fill="#f0f6fc" text-anchor="start" font-size="17" font-weight="400">v1</text>
+<text x="535" y="210" fill="#f0f6fc" text-anchor="start" font-size="17" font-weight="400">—</text>
+<text x="784" y="210" fill="#ffb875" text-anchor="start" font-size="17" font-weight="600">Deleted</text>
+<rect x="29" y="225" width="876" height="37" fill="#102435" rx="6"/>
+<text x="36" y="252" fill="#f0f6fc" text-anchor="start" font-size="17" font-weight="400">stable.txt</text>
+<text x="324" y="252" fill="#f0f6fc" text-anchor="start" font-size="17" font-weight="400">v1</text>
+<text x="535" y="252" fill="#f0f6fc" text-anchor="start" font-size="17" font-weight="400">v1</text>
+<text x="784" y="252" fill="#a7bdd1" text-anchor="start" font-size="17" font-weight="600">Unchanged</text>
+</svg>
